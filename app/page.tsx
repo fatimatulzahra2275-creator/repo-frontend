@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import Navbar from '@/app/components/Navbar'
-
+// Example: adjust the path to where your login function actually exists
+import { login } from '@/lib/auth';
 export default function HomePage() {
   return (
     <div className="min-h-screen bg-white">
