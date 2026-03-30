@@ -1,0 +1,6 @@
+[build]
+  command = "npm run netlify-build"
+  publish = ".next"
+
+[context.production.environment]
+  NEXT_PUBLIC_API_URL = "https://repo-backend.up.railway.app"
